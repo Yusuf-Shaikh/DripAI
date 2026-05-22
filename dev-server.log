@@ -1,0 +1,12 @@
+
+> dripai@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.7:3000
+✓ Ready in 611ms
+
+ GET / 200 in 2.6s (next.js: 2.5s, application-code: 137ms)
+ GET / 200 in 109ms (next.js: 21ms, application-code: 88ms)
+[browser] Image with src "http://localhost:3000/vercel.svg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
